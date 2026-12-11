@@ -38,7 +38,7 @@ Set the following values in `.env` as needed:
 | Variable | Required for | Description |
 | --- | --- | --- |
 | `GEMINI_API_KEY` | AI assistant | Server-side Gemini API key |
-| `GEMINI_MODEL` | AI assistant | Gemini model name; defaults to `gemini-2.5-flash` |
+| `GEMINI_MODEL` | AI assistant | Gemini model name; defaults to `gemini-3.5-flash-lite` |
 | `VITE_SUPABASE_URL` | Authentication and cloud assignments | Supabase project URL |
 | `VITE_SUPABASE_ANON_KEY` | Authentication and cloud assignments | Supabase publishable/anon key |
 

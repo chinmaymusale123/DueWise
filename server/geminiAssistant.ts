@@ -36,7 +36,7 @@ export interface StudyCoachRequest {
   currentTime: string;
 }
 
-const GEMINI_MODEL = process.env.GEMINI_MODEL?.trim() || 'gemini-2.5-flash';
+const GEMINI_MODEL = process.env.GEMINI_MODEL?.trim() || 'gemini-3.5-flash-lite';
 
 export function isGeminiApiKeyConfigured(): boolean {
   const apiKey = process.env.GEMINI_API_KEY?.trim();
